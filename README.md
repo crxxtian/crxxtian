@@ -1,69 +1,50 @@
+<div align="center">
+  <img src="./assets/hero.svg" alt="CRXXTIAN — threat hunter and detection builder" width="100%">
 
-[![](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=F70000&width=600&lines=Cybersecurity+Student+%26+Engineer;Web+Hacking+Enthusiast;CTF+Addict)](https://git.io/typing-svg)
+  <br>
 
+  **Finding the signal in the noise.**
 
-<p align="center">
-  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="200px">
-</p>
+  Threat hunting · Detection engineering · Security tooling
 
----
-
-## **whoami**
-- Cybersecurity Student, Researcher, and Analyst.
-- AWS SAA, AWS CCP, VMware DCV Certified. (Sec+ soon)
-- Programming: Python, Bash, PowerShell, C++, Java (SpringBoot), SQL, HTML, CSS, JS
-- Passion for all things cyber and finance.  
-- Recently diving into web development and exploitation.
-
+  [Field notes](https://www.cbug.dev) · [Repositories](https://github.com/crxxtian?tab=repositories)
+</div>
 
 ---
 
-**Some of the tools I have experience with:**
+### `whoami`
 
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6C37?style=for-the-badge&logo=burp-suite&logoColor=white)  
-![Metasploit](https://img.shields.io/badge/Metasploit-Blue?style=for-the-badge&logo=metasploit&logoColor=white)  
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)  
-![CrowdStrike](https://img.shields.io/badge/CrowdStrike-FF0000?style=for-the-badge)  
-![Microsoft Defender](https://img.shields.io/badge/Microsoft_Defender-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)  
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)  
-![Proofpoint](https://img.shields.io/badge/Proofpoint-Email_Security-purple?style=for-the-badge)  
-![Netskope](https://img.shields.io/badge/Netskope-Secure_Web_Gateway-0057FF?style=for-the-badge)  
-![Tripwire](https://img.shields.io/badge/Tripwire-File_Integrity_Monitoring-FF6C37?style=for-the-badge)  
-![Azure Sentinel](https://img.shields.io/badge/Azure_Sentinel-Threat_Intelligence-blue?style=for-the-badge)  
-![Google Chronicle](https://img.shields.io/badge/Google_Chronicle-Threat_Hunting-green?style=for-the-badge)  
+I'm a threat hunter who likes turning scattered telemetry into a clear story: what happened, why it matters, and how to catch it again.
 
----
+I build small tools, test detection ideas, and write about the parts of security work that reward curiosity and careful evidence.
 
+### `current_focus`
 
-**I've done some programming using:**
+| Hunt | Build | Investigate |
+| --- | --- | --- |
+| Endpoint, identity, cloud, and network activity | Detection logic and repeatable workflows | Suspicious execution chains and attacker behavior |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)  
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)  
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)  
+### `working_set`
 
+```text
+Query       KQL · SPL · SQL
+Code        Python · PowerShell · Bash · JavaScript
+Telemetry   Endpoint · Network · Cloud
+Practice    Hypothesis → evidence → detection → validation
+```
 
----
+<details>
+<summary><strong>How I approach a hunt</strong></summary>
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)  
+1. Start with a behavior worth explaining.
+2. Follow the process, identity, and network trail.
+3. Test competing explanations against the evidence.
+4. Turn what holds up into a detection someone else can use.
 
----
-
-## 🚀 **GitHub Stats & Contributions**
-![](https://github-readme-activity-graph.vercel.app/graph?username=CRXXTIAN&theme=dracula)  
-
-![](https://github-readme-stats.vercel.app/api?username=CRXXTIAN&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)  
-
-![](https://github-profile-trophy.vercel.app/?username=CRXXTIAN&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4)  
+</details>
 
 ---
 
-<p align="center">
-  <img src="https://i.giphy.com/o0vwzuFwCGAFO.webp" width="300px">
-  <img src="https://media.tenor.com/Mfw-y4gYsIkAAAAM/hacker-hamster.gif" width="300px">
-</p>
-
----
-
-![](https://komarev.com/ghpvc/?username=CRXXTIAN&color=blue&style=flat-square)
-
+<div align="center">
+  <sub>Quiet profile. Loud signal.</sub>
+</div>
