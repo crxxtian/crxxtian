@@ -3,11 +3,9 @@
 
   <br>
 
-  **Finding the signal in the noise.**
-
-  Threat hunting · Detection engineering · Security tooling
-
-  [Field notes](https://www.cbug.dev) · [Repositories](https://github.com/crxxtian?tab=repositories)
+  <p><strong>Finding the signal in the noise.</strong></p>
+  <p>Threat hunting · Detection engineering · Security tooling</p>
+  <p><a href="https://www.cbug.dev">Field notes</a> · <a href="https://github.com/crxxtian?tab=repositories">Repositories</a></p>
 </div>
 
 ---
