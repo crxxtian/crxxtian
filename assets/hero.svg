@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="CRXXTIAN threat hunter banner">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="crxxtian security profile banner">
   <defs>
     <linearGradient id="bg" x2="1" y2="1">
       <stop stop-color="#080d19"/>
@@ -21,9 +21,9 @@
   <circle cx="89" cy="48" r="5" fill="#42e8bd"/>
   <text x="110" y="53" fill="#8094ad" font-family="Consolas, monospace" font-size="15">/home/crxxtian/hunt</text>
   <line x1="24" y1="70" x2="1176" y2="70" stroke="#36506b"/>
-  <text x="60" y="125" fill="#42e8bd" font-family="Consolas, monospace" font-size="17" letter-spacing="2">SIGNAL FOUND</text>
+  <text x="60" y="125" fill="#42e8bd" font-family="Consolas, monospace" font-size="17" letter-spacing="2">SECURITY NOTES &amp; PROJECTS</text>
   <text x="58" y="194" fill="#f2f7ff" font-family="Consolas, monospace" font-size="62" font-weight="700" letter-spacing="3">CRXXTIAN</text>
-  <text x="61" y="233" fill="#a4b5cb" font-family="Consolas, monospace" font-size="22" letter-spacing="4">THREAT HUNTER  /  DETECTION BUILDER</text>
+  <text x="61" y="233" fill="#a4b5cb" font-family="Consolas, monospace" font-size="22" letter-spacing="4">THREAT HUNTING  /  MALWARE  /  WEB SECURITY</text>
   <path d="M60 263H118L137 251L156 274L179 243L199 262H475" fill="none" stroke="url(#signal)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <g transform="translate(962 178)">
     <circle r="101" fill="none" stroke="#30475e" stroke-width="1.5"/>
