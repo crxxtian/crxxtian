@@ -6,7 +6,7 @@
 
 I work in threat hunting. I like the part where a weird process tree or a stray network connection turns into a story you can actually explain.
 
-This is where I put tools, notes, and whatever rabbit hole I've fallen into lately. Usually that's malware, threat intel, web app security, or a detection I want to test properly.
+This is where I put tools, notes, and whatever rabbit hole I've fallen into lately. Usually that's macOS malware, threat intel, web app security, or a detection I want to test properly.
 
 Outside of that, I still enjoy CTFs, following the markets, and building little websites for no particularly good reason.
 
@@ -19,4 +19,3 @@ Outside of that, I still enjoy CTFs, following the markets, and building little 
 
 `Python` · `PowerShell` · `Bash` · `Splunk` · `Microsoft Defender` · `Wireshark`
 
-You can find my writing at **[cbug.dev](https://www.cbug.dev)**.
