@@ -1,48 +1,22 @@
-<div align="center">
-  <img src="./assets/hero.svg" alt="CRXXTIAN — threat hunter and detection builder" width="100%">
+<p align="center">
+  <img src="./assets/hero.svg" alt="crxxtian — threat hunting, malware, web security" width="100%">
+</p>
 
-  <br>
+### hey, i'm crxxtian
 
-  <p><strong>Finding the signal in the noise.</strong></p>
-  <p>Threat hunting · Detection engineering · Security tooling</p>
-  <p><a href="https://www.cbug.dev">Field notes</a> · <a href="https://github.com/crxxtian?tab=repositories">Repositories</a></p>
-</div>
+I work in threat hunting. I like the part where a weird process tree or a stray network connection turns into a story you can actually explain.
 
----
+This is where I put tools, notes, and whatever rabbit hole I've fallen into lately. Usually that's malware, threat intel, web app security, or a detection I want to test properly.
 
-### `whoami`
+Outside of that, I still enjoy CTFs, following the markets, and building little websites for no particularly good reason.
 
-I'm a threat hunter who likes turning scattered telemetry into a clear story: what happened, why it matters, and how to catch it again.
+### a couple things i've made
 
-I build small tools, test detection ideas, and write about the parts of security work that reward curiosity and careful evidence.
+- **[Electrosploit](https://github.com/crxxtian/Electrosploit)** — an Electron security scanner I built for app triage and bug bounty work.
+- **[cbug.dev](https://www.cbug.dev)** — my blog, experiments, and a very sleepy cat.
 
-### `current_focus`
+### things i tend to use
 
-| Hunt | Build | Investigate |
-| --- | --- | --- |
-| Endpoint, identity, cloud, and network activity | Detection logic and repeatable workflows | Suspicious execution chains and attacker behavior |
+`Python` · `PowerShell` · `Bash` · `Splunk` · `Microsoft Defender` · `Wireshark`
 
-### `working_set`
-
-```text
-Query       KQL · SPL · SQL
-Code        Python · PowerShell · Bash · JavaScript
-Telemetry   Endpoint · Network · Cloud
-Practice    Hypothesis → evidence → detection → validation
-```
-
-<details>
-<summary><strong>How I approach a hunt</strong></summary>
-
-1. Start with a behavior worth explaining.
-2. Follow the process, identity, and network trail.
-3. Test competing explanations against the evidence.
-4. Turn what holds up into a detection someone else can use.
-
-</details>
-
----
-
-<div align="center">
-  <sub>Quiet profile. Loud signal.</sub>
-</div>
+You can find my writing at **[cbug.dev](https://www.cbug.dev)**.
