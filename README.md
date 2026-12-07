@@ -3,10 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IR-incident%20responder-c1445a?style=for-the-badge" alt="Incident responder">
-  <img src="https://img.shields.io/badge/HUNT-threat%20hunter-2e9b88?style=for-the-badge" alt="Threat hunter">
-  <img src="https://img.shields.io/badge/DETECT-detection%20engineer-377cc8?style=for-the-badge" alt="Detection engineer">
-  <img src="https://img.shields.io/badge/PURPLE-purple%20teamer-8e65d5?style=for-the-badge" alt="Purple teamer">
+  <img src="./assets/roles.svg" width="100%" alt="Incident responder, threat hunter, detection engineer, purple teamer">
 </p>
 
 ### hey, i'm crxxtian
@@ -24,15 +21,15 @@ Away from work, I end up reading about macOS malware, playing CTFs, poking at we
 
 `Python` · `PowerShell` · `Bash` · `Splunk` · `Microsoft Defender` · `Wireshark`
 
-### github activity
+### github snapshot
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=crxxtian&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" height="170" alt="GitHub contribution stats">
+  <a href="https://github.com/crxxtian?tab=repositories">
+    <img src="./assets/stats.svg" width="100%" alt="Public GitHub snapshot: 7 public repositories, 2 featured projects, cbug.dev launched in 2026">
+  </a>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=crxxtian&amp;theme=dracula&amp;hide_border=true" width="100%" alt="GitHub activity graph">
-</p>
+<p align="center"><a href="https://github.com/crxxtian">live contribution calendar on GitHub</a></p>
 
 <p align="center">
   <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="150" alt="Animated cat at a computer">
