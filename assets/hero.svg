@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="CRXXTIAN threat hunter banner">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#080d19"/>
+      <stop offset="1" stop-color="#121d31"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="0" x2="1">
+      <stop stop-color="#42e8bd"/>
+      <stop offset="1" stop-color="#6ba8ff"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#26364c" stroke-width="1"/>
+    </pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)" opacity=".38"/>
+  <rect x="24" y="24" width="1152" height="272" rx="12" fill="#0a1221" fill-opacity=".72" stroke="#36506b"/>
+  <circle cx="53" cy="48" r="5" fill="#ff6978"/>
+  <circle cx="71" cy="48" r="5" fill="#e8c65a"/>
+  <circle cx="89" cy="48" r="5" fill="#42e8bd"/>
+  <text x="110" y="53" fill="#8094ad" font-family="Consolas, monospace" font-size="15">/home/crxxtian/hunt</text>
+  <line x1="24" y1="70" x2="1176" y2="70" stroke="#36506b"/>
+  <text x="60" y="125" fill="#42e8bd" font-family="Consolas, monospace" font-size="17" letter-spacing="2">SIGNAL FOUND</text>
+  <text x="58" y="194" fill="#f2f7ff" font-family="Consolas, monospace" font-size="62" font-weight="700" letter-spacing="3">CRXXTIAN</text>
+  <text x="61" y="233" fill="#a4b5cb" font-family="Consolas, monospace" font-size="22" letter-spacing="4">THREAT HUNTER  /  DETECTION BUILDER</text>
+  <path d="M60 263H118L137 251L156 274L179 243L199 262H475" fill="none" stroke="url(#signal)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(962 178)">
+    <circle r="101" fill="none" stroke="#30475e" stroke-width="1.5"/>
+    <circle r="72" fill="none" stroke="#30475e" stroke-width="1.5"/>
+    <circle r="42" fill="none" stroke="#30475e" stroke-width="1.5"/>
+    <path d="M-105 0H105M0-105V105" stroke="#30475e" stroke-width="1.5"/>
+    <path d="M0 0L74-74A105 105 0 0 1 104 17Z" fill="#42e8bd" opacity=".11"/>
+    <path d="M0 0L74-74" stroke="#42e8bd" stroke-width="2.5"/>
+    <circle cx="45" cy="-34" r="5" fill="#42e8bd" filter="url(#glow)"/>
+    <circle cx="45" cy="-34" r="4" fill="#42e8bd"/>
+    <circle cx="-59" cy="40" r="3" fill="#6ba8ff"/>
+    <circle cx="79" cy="49" r="3" fill="#6ba8ff"/>
+  </g>
+  <text x="1050" y="280" fill="#6d839c" font-family="Consolas, monospace" font-size="12">SCAN // 001</text>
+</svg>
