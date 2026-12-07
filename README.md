@@ -11,7 +11,7 @@
 
 ### hey, i'm crxxtian
 
-I do incident response, threat hunting, detection engineering, and purple teaming. I like taking an attack apart and checking what the logs actually show.
+I'm an incident responder, threat hunter, detection engineer, and purple teamer. I like the hands-on part: replay the thing, watch the logs, fix the alert.
 
 Away from work, I end up reading about macOS malware, playing CTFs, poking at web apps, following the markets, or rebuilding my site again. The cat on it has a better work-life balance than I do.
 
