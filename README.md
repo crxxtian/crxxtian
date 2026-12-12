@@ -13,8 +13,8 @@ I'm always looking to connect with other security professionals and network!
 ### stuff i've built
 
 - **[Electrosploit](https://github.com/crxxtian/Electrosploit)** — an Electron app security scanner for triage and bug bounty work.
-- **[cbug.dev](https://www.cbug.dev)** — my blog, notes, and the aforementioned cat.
-
+- **[cbug.dev](https://www.cbug.dev)** — my blog and personal site
+  
 ### SIEMs I have experience with:
 `Elastic` · `Microsoft Sentinel` · `Splunk` · `Google SecOps` · `CrowdStrike Falcon`
 
